@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haticee2023-create.github.io/sitemap.xml
